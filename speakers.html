@@ -1,280 +1,329 @@
+
 <!doctype html>
-<html lang="en" data-bs-theme="auto">
-  <head>
-      
-    <script src="js/color-modes.js"></script>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="IFIP SEC conferences are the flagship events of the International Federation for Information Processing (IFIP) Technical Committee 11 (TC11) on Information Security and Privacy Protection in Information Processing Systems.
-	
-	The IFIP SEC conferences aim to bring together primarily researchers, but also practitioners from academia, industry and governmental institutions to elaborate and discuss IT Security and Privacy Challenges that we are facing today and will be facing into the future.
-	
-	Join us for our next event.">
-	<meta name="keywords" content="Information security conference privacy conference security conference IFIP Security Conference SEC2027">
-    <meta name="author" content="Paul Haskell-Dowland (TC11)">
+<title>IFIP TC11 SEC 2027 - Keynotes</title>
+<meta name="description" content="Keynote and invited speakers at IFIP SEC 2027, 14-16 June, Linköping, Sweden.">
+<meta name="author" content="IFIP TC11">
 
-    <title>IFIP TC11 SEC Conference 2027, 14-16 June, Linköping, Sweden</title>
+<meta property="og:title" content="IFIP TC11 SEC Conference 2027 - Keynotes">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ifipsec.org/speakers.html">
+<meta property="og:image" content="https://ifipsec.org/images/IFIPSecLogoOG.png">
 
-	<!-- Facebook OG Tags -->
-	<meta property="og:url" content="https://ifipsec.org">
-	<meta property="og:type" content="website">
-	<meta property="og:title" content="IFIP TC11 SEC Conference 2027, 14-16 June, Linköping, Sweden">
-	<meta property="og:description" content="IFIP SEC conferences are the flagship events of the International Federation for Information Processing (IFIP) Technical Committee 11 (TC11) on Information Security and Privacy Protection in Information Processing Systems.
+<link rel="icon" type="image/png" href="/favicon-32x32.png">
 
-	The IFIP SEC conferences aim to bring together primarily researchers, but also practitioners from academia, industry and governmental institutions to elaborate and discuss IT Security and Privacy Challenges that we are facing today and will be facing into the future.
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
 
-	Join us for our next event.">
-	<meta property="og:image" content="/images/IFIPSecLogoOG.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 
-	<!-- Twitter/X OG Tags -->
-	<meta name="twitter:card" content="summary_large_image">
-	<meta property="twitter:domain" content="ifipsec.org">
-	<meta property="twitter:url" content="https://ifipsec.org">
-	<meta name="twitter:title" content="IFIP TC11 SEC Conference 2027, 14-16 June, Linköping, Sweden">
-	<meta name="twitter:description" content="IFIP SEC conferences are the flagship events of the International Federation for Information Processing (IFIP) Technical Committee 11 (TC11) on Information Security and Privacy Protection in Information Processing Systems.
+<style>
+body {
+    background: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
 
-	The IFIP SEC conferences aim to bring together primarily researchers, but also practitioners from academia, industry and governmental institutions to elaborate and discuss IT Security and Privacy Challenges that we are facing today and will be facing into the future.
+.navbar-brand {
+    font-weight: 600;
+    letter-spacing: .3px;
+}
 
-	Join us for our next event.">
-	<meta name="twitter:image" content="/images/IFIPSecLogoOG.png">
+.keynotes-page {
+    max-width: 1140px;
+    margin: auto;
+    padding: 20px 25px 50px;
+}
 
+.breadcrumb {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
 
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+.breadcrumb a {
+    color: var(--bs-secondary-color);
+    text-decoration: none;
+}
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" integrity="sha512-jnSuA4Ss2PkkikSOLtYs8BlYIeeIK1h99ty4YfvRPAlzr377vr3CXDb7sb7eEEBYjDtcYj+AjBH3FLv5uSJuXg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-	
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" integrity="sha384-tViUnnbYAV00FLIhhi3v/dWt3Jxw4gZQcNoSCxCIFNJVCx7/D55/wXsrNIRANwdD" crossorigin="anonymous">
-	
-    <!-- Favicons -->
-	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-	<link rel="manifest" href="/site.webmanifest">
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
 
-    <meta name="theme-color" content="#712cf9">
+.keynotes-page h1 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 22px;
+}
 
+.intro {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
 
-    <style>
-      .bd-placeholder-img {
-        font-size: 1.125rem;
-        text-anchor: middle;
-        -webkit-user-select: none;
-        -moz-user-select: none;
-        user-select: none;
-      }
+.keynote-speaker {
+    margin-bottom: 35px;
+    scroll-margin-top: 85px;
+}
 
-      @media (min-width: 768px) {
-        .bd-placeholder-img-lg {
-          font-size: 3.5rem;
-        }
-      }
+.keynote-speaker h3 {
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 18px;
+}
 
-      .b-example-divider {
+.keynote-speaker h3 a {
+    color: var(--bs-body-color);
+    text-decoration: none;
+}
+
+.keynote-speaker h3 a:hover {
+    color: var(--bs-primary);
+    text-decoration: underline;
+}
+
+.keynote-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.keynote-content img {
+    width: 260px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.keynote-details {
+    flex: 1 1 320px;
+    min-width: 0;
+}
+
+.keynote-details p {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 15px;
+}
+
+.keynote-details a {
+    text-decoration: none;
+}
+
+.keynote-details a:hover {
+    text-decoration: underline;
+}
+
+.keynote-divider {
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid var(--bs-border-color);
+    opacity: 1;
+}
+
+footer {
+    border-top: 1px solid var(--bs-border-color);
+}
+
+@media (max-width: 600px) {
+    .keynotes-page {
+        padding: 15px;
+    }
+
+    .keynotes-page h1 {
+        font-size: 27px;
+    }
+
+    .keynote-content {
+        display: block;
+    }
+
+    .keynote-content img {
         width: 100%;
-        height: 3rem;
-        background-color: rgba(0, 0, 0, .1);
-        border: solid rgba(0, 0, 0, .15);
-        border-width: 1px 0;
-        box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
-      }
+        max-width: 260px;
+        margin-bottom: 18px;
+    }
+}
+</style>
+</head>
 
-      .b-example-vr {
-        flex-shrink: 0;
-        width: 1.5rem;
-        height: 100vh;
-      }
+<body>
 
-      .bi {
-        vertical-align: -.125em;
-        fill: currentColor;
-      }
+<!-- NAVIGATION -->
+<header>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
 
-      .nav-scroller {
-        position: relative;
-        z-index: 2;
-        height: 2.75rem;
-        overflow-y: hidden;
-      }
+<a class="navbar-brand" href="index.html">IFIP SEC27</a>
 
-      .nav-scroller .nav {
-        display: flex;
-        flex-wrap: nowrap;
-        padding-bottom: 1rem;
-        margin-top: -1px;
-        overflow-x: auto;
-        text-align: center;
-        white-space: nowrap;
-        -webkit-overflow-scrolling: touch;
-      }
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#mainNav"
+aria-controls="mainNav" aria-expanded="false"
+aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
 
-      .btn-bd-primary {
-        --bd-violet-bg: #712cf9;
-        --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+<div class="collapse navbar-collapse" id="mainNav">
+<ul class="navbar-nav me-auto mb-2 mb-lg-0">
 
-        --bs-btn-font-weight: 600;
-        --bs-btn-color: var(--bs-white);
-        --bs-btn-bg: var(--bd-violet-bg);
-        --bs-btn-border-color: var(--bd-violet-bg);
-        --bs-btn-hover-color: var(--bs-white);
-        --bs-btn-hover-bg: #6528e0;
-        --bs-btn-hover-border-color: #6528e0;
-        --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
-        --bs-btn-active-color: var(--bs-btn-hover-color);
-        --bs-btn-active-bg: #5a23c8;
-        --bs-btn-active-border-color: #5a23c8;
-      }
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
 
-      .bd-mode-toggle {
-        z-index: 1500;
-      }
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#"
+data-bs-toggle="dropdown">Submission</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="cfp.html">Call for papers</a></li>
+<li><a class="dropdown-item" href="guidelines.html">Submit a Paper</a></li>
+<li><a class="dropdown-item" href="committees.html">Committees</a></li>
+<li><a class="dropdown-item" href="dates.html">Important dates</a></li>
+<li><a class="dropdown-item" href="registration.html">Registration</a></li>
+</ul>
+</li>
 
-      .bd-mode-toggle .dropdown-menu .active .bi {
-        display: block !important;
-      }
-    </style>
+<li class="nav-item dropdown">
+<a class="nav-link active dropdown-toggle" href="#"
+data-bs-toggle="dropdown" aria-current="page">Conference</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="committees.html">Committees</a></li>
+<li><a class="dropdown-item" href="dates.html">Important dates</a></li>
+<li><a class="dropdown-item active" href="speakers.html">Keynotes/speakers</a></li>
+<li><a class="dropdown-item" href="program.html">Program</a></li>
+<li><a class="dropdown-item" href="registration.html">Registration</a></li>
+<li><hr class="dropdown-divider"></li>
+<li><a class="dropdown-item" href="index.html#WISM">WISM (WG11.1)</a></li>
+<li><a class="dropdown-item" href="index.html#WISE">WISE (WG11.8)</a></li>
+</ul>
+</li>
 
-    
-  </head>
-  <body>
-    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
-      <symbol id="check2" viewBox="0 0 16 16">
-        <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"/>
-      </symbol>
-      <symbol id="circle-half" viewBox="0 0 16 16">
-        <path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"/>
-      </symbol>
-      <symbol id="moon-stars-fill" viewBox="0 0 16 16">
-        <path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"/>
-        <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"/>
-      </symbol>
-      <symbol id="sun-fill" viewBox="0 0 16 16">
-        <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"/>
-      </symbol>
-    </svg>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#"
+data-bs-toggle="dropdown">Logistics</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="accommodation.html">Accommodation</a></li>
+<li><a class="dropdown-item" href="travel.html">Travel</a></li>
+<li><a class="dropdown-item" href="venue.html">Venue</a></li>
+</ul>
+</li>
 
-    <div class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle">
-      <button class="btn btn-bd-primary py-2 dropdown-toggle d-flex align-items-center"
-              id="bd-theme"
-              type="button"
-              aria-expanded="false"
-              data-bs-toggle="dropdown"
-              aria-label="Toggle theme (auto)">
-        <svg class="bi my-1 theme-icon-active" width="1em" height="1em"><use href="#circle-half"></use></svg>
-        <span class="visually-hidden" id="bd-theme-text">Toggle theme</span>
-      </button>
-      <ul class="dropdown-menu dropdown-menu-end shadow" aria-labelledby="bd-theme-text">
-        <li>
-          <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="light" aria-pressed="false">
-            <svg class="bi me-2 opacity-50" width="1em" height="1em"><use href="#sun-fill"></use></svg>
-            Light
-            <svg class="bi ms-auto d-none" width="1em" height="1em"><use href="#check2"></use></svg>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="dark" aria-pressed="false">
-            <svg class="bi me-2 opacity-50" width="1em" height="1em"><use href="#moon-stars-fill"></use></svg>
-            Dark
-            <svg class="bi ms-auto d-none" width="1em" height="1em"><use href="#check2"></use></svg>
-          </button>
-        </li>
-        <li>
-          <button type="button" class="dropdown-item d-flex align-items-center active" data-bs-theme-value="auto" aria-pressed="true">
-            <svg class="bi me-2 opacity-50" width="1em" height="1em"><use href="#circle-half"></use></svg>
-            Auto
-            <svg class="bi ms-auto d-none" width="1em" height="1em"><use href="#check2"></use></svg>
-          </button>
-        </li>
-      </ul>
-    </div>
+<li class="nav-item">
+<a class="nav-link" href="registration.html">Registration</a>
+</li>
 
-    
-    <header data-bs-theme="dark">
-      <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Third navbar example">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="index.html">IFIP SEC27</a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample03" aria-controls="navbarsExample03" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
+<li class="nav-item">
+<a class="nav-link" href="https://history.ifipsec.org/">SEC History</a>
+</li>
 
-          <div class="collapse navbar-collapse" id="navbarsExample03">
-            <ul class="navbar-nav me-auto mb-2 mb-sm-0">
-              <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="index.html">Home</a>
-              </li>
-              <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Submission</a>
-                  <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="cfp.html">Call for papers</a></li>
-					  <li><a class="dropdown-item" href="guidelines.html">Submit a Paper</a></li>
-                    <li><a class="dropdown-item" href="committees.html">Committees</a></li>
-                    <li><a class="dropdown-item" href="dates.html">Important dates</a></li>
-                    <li><a class="dropdown-item" href="registration.html">Registration</a></li>
-                  </ul>
-              </li>
-              <li class="nav-item dropdown">
-                  <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Conference</a>
-                  <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="committees.html">Committees</a></li>
-                    <li><a class="dropdown-item" href="dates.html">Important dates</a></li>
-                    <li><a class="dropdown-item active" href="speakers.html">Keynotes/speakers</a></li>
-                    <li><a class="dropdown-item" href="program.html">Program</a></li>
-                    <li><a class="dropdown-item" href="registration.html">Registration</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="index.html#WISM">WISM (WG11.1)</a></li>
-                    <li><a class="dropdown-item" href="index.html#WISE">WISE (WG11.8)</a></li>
-                  </ul>
-              </li>
-              <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Logistics</a>
-                  <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="accommodation.html">Accommodation</a></li>
-                    <li><a class="dropdown-item" href="travel.html">Travel</a></li>
-                    <li><a class="dropdown-item" href="venue.html">Venue</a></li>
-                  </ul>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="registration.html">Registration</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="https://history.ifipsec.org/">SEC History</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </header>
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
 
-    <main>
-      <section class="text-center container">
-        <div class="row py-lg-3">
-          <div class="col-lg-10 col-md-12 mx-auto">
-            <h2 class="fw-light">Keynotes/Invited Speakers</h2>
-          </div>
-          <div class="col-lg-5 col-md-7 mx-auto">
-            <img src="images/IFIPSec27Logo.png" class="img-fluid m-3" alt="IFIP SEC Logo"/>
-          </div>
-          <div class="col-lg-10 col-md-12 mx-auto">
+</ul>
+</div>
+</div>
+</nav>
+</header>
 
-			<p>Speakers will be announced closer to the event.</p>
+<!-- MAIN CONTENT -->
+<main>
 
-          </div>
-        </div>
-      </section>
-    </main>
+<div class="text-center py-3">
+    <img src="images/IFIPSec27Logo.png"
+         class="img-fluid"
+         style="max-width:450px"
+         alt="IFIP SEC 2027 Logo">
+</div>
 
-    <footer class="text-body-secondary py-5">
-      <div class="container">
-        <p class="float-end mb-1">
-          <a href="#">Back to top</a>
-        </p>
-        <p class="mb-1">&copy; IFIP TC11</p>
-      </div>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js" integrity="sha512-7Pi/otdlbbCR+LnW+F7PwFcSDJOuUJB3OxtEHbg4vSMvzvJjde4Po1v4BR9Gdc9aXNUNFVUY+SK51wWT8WF0Gg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<section class="keynotes-page">
 
-  </body>
+<div class="breadcrumb">
+    <a href="index.html">IFIP SEC 2027</a> /
+    <span>Keynotes</span>
+</div>
+
+<h1>Keynotes</h1>
+
+<div class="keynote-speaker" id="june-andronick">
+
+<h3>
+    <a href="#june-andronick">June Andronick</a>
+</h3>
+
+<div class="keynote-content">
+
+<img
+    src="assets/june.png"
+    alt="June Andronick">
+
+<div class="keynote-details">
+
+<p>
+<strong>Bio:</strong>
+June Andronick is CEO and co-founder of Proofcraft, a company providing commercial support for software verification in general and for the seL4 microkernel in particular. She is also CEO of the seL4 Foundation, supporting the technology and community of seL4 users, adopters and developers. June has extensive leadership experience towards making the vision of verified software a reality in mainstream critical software. She was previously leading the Trustworthy Systems group, and contributed to the original seL4 verification. She holds a PhD in Computer Science from the University of Paris-Sud, France.
+</p>
+
+</div>
+</div>
+</div>
+
+<div class="keynote-speaker" id="">
+
+<h3>
+    <a href="#andrei-sabelfeld">Andrei-Sabelfeld</a>
+</h3>
+
+<div class="keynote-content">
+
+<img
+    src="assets/andrei.png"
+    alt="Andrei Sabelfeldt">
+
+<div class="keynote-details">
+
+<strong>Bio:</strong>
+Andrei Sabelfeld is Professor at Chalmers University of Technology, Visiting Professor at KTH, and, previously, Researcher at Cornell University in Ithaca, NY, USA. Andrei's cybersecurity research spans from foundations to applications in a range of topics including software security, web security, IoT security, security foundations, and applied cryptography. He is a recipient of a number of prestigious prizes and awards from ERC, KAW, SSF, VR, WASP, Chalmers, Google, Amazon, Meta, and OpenAI.
+</p>
+
+
+</div>
+</div>
+</div>
+
+
+
+</section>
+</main>
+
+
+<!-- ====================================== -->
+<!-- FOOTER -->
+<!-- ====================================== -->
+
+<footer class="text-body-secondary py-4">
+
+<div class="container">
+
+<p class="float-end mb-1">
+<a href="#">Back to top</a>
+</p>
+
+<p class="mb-1">&copy; IFIP TC11</p>
+
+<p class="small mb-0">
+IFIP SEC 2027 · 14–16 June · Linköping, Sweden
+</p>
+
+</div>
+</footer>
+
+
+<!-- BOOTSTRAP JAVASCRIPT -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+
+</body>
 </html>
